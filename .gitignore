@@ -1,0 +1,55 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Pytest ---
+.pytest_cache/
+.cache/
+reports/
+*.html
+*.xml
+*.log
+
+# --- IDE / Editor ---
+.idea/
+.vscode/
+*.iml
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Appium / Android specific ---
+*.apk
+*.ap_
+appium.log
+*.trace
+
+# --- Logs / Temp ---
+logs/
+*.tmp
+*.temp
+*.bak
+
+# --- Coverage / Reports ---
+.coverage
+coverage.xml
+htmlcov/
+.allure-results/
+allure-report/
+
+# --- Node (Appium npm global installs) ---
+node_modules/
+npm-debug.log
+package-lock.json
+
+# --- Custom user config ---
+config/local_config.py
+config/secrets.json
